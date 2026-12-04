@@ -1,0 +1,8 @@
+{
+    "name": "PlayTime Flix Repository",
+    "description": "Cloudstream VOD provider for PlayTime Flix (flix.playtimebd.live)",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/user/PlayTimeFlix/builds/plugins.json"
+    ]
+}
